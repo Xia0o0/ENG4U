@@ -1,51 +1,32 @@
-# Arquitetura proposta — Abrindo Portas
+# Arquitetura do sistema: ENG4U (Abrindo Portas)
 
-**Status:** projeto técnico proposto; implementação pendente.
+**Status:** implementada em [`mobile/`](../../mobile) com React Native, Expo SDK 58, TypeScript e AsyncStorage.
 
 ## Visão geral
 
-O aplicativo será desenvolvido inicialmente para Android, com processamento local e prioridade para leitura e prática offline.
+O aplicativo foi desenvolvido com foco em dispositivos Android e funcionamento offline no próprio aparelho do aluno. A organização do código separa as telas da interface, o estado reativo, os algoritmos de processamento e o armazenamento local.
 
-A arquitetura separa a interface, a lógica das funcionalidades e o acesso aos dados.
+![Diagrama da arquitetura](./arquitetura.jpg)
 
-![Arquitetura proposta](arquitetura.jpg)
+## Divisão em camadas
 
-## Responsabilidades
+| Camada | Arquivos principais | Responsabilidades |
+|---|---|---|
+| Interface | [`App.tsx`](../../mobile/App.tsx), [`src/screens/`](../../mobile/src/screens) e [`src/components/`](../../mobile/src/components) | Exibir módulos, capítulos, leitor de lições, busca, exercícios, resultado e progresso. |
+| Estado global | [`StudyContext.tsx`](../../mobile/src/context/StudyContext.tsx) | Sincronizar as telas com os registros salvos e atualizar os indicadores a cada atividade. |
+| Serviços e algoritmos | [`contentTree.ts`](../../mobile/src/services/contentTree.ts), [`searchEngine.ts`](../../mobile/src/services/searchEngine.ts) e [`exerciseEngine.ts`](../../mobile/src/services/exerciseEngine.ts) | Validar o JSON, montar a árvore de aulas, executar busca binária e textual, corrigir respostas e embaralhar revisões. |
+| Dados e persistência | [`conteudo.json`](../../mobile/src/data/conteudo.json) e [`storageService.ts`](../../mobile/src/services/storageService.ts) | Disponibilizar o conteúdo didático embutido e gravar progresso e tentativas no `AsyncStorage`. |
 
-| Parte | Responsabilidades |
-|---|---|
-| Interface | Apresentar módulos, capítulos, lições, busca, exercícios, resultados e progresso. |
-| Consulta de conteúdo e busca | Ler o conteúdo estruturado e localizar vocabulários, traduções e regras gramaticais. |
-| Exercícios e revisão | Apresentar atividades, validar respostas, fornecer feedback e organizar quizzes por capítulo. |
-| Progresso e desempenho | Controlar o estado das lições e calcular indicadores de conclusão e acertos. |
-| Conteúdo em JSON | Organizar módulos, capítulos, lições, exercícios, alternativas e gabaritos. |
-| Persistência local | Salvar e recuperar progresso e tentativas no dispositivo. |
+## Fluxo principal de execução
 
-## Fluxo principal
+1. Na abertura do aplicativo, `contentTree.ts` valida `conteudo.json`, monta a árvore ordenada e cria mapas de consulta por ID e o vetor ordenado de vocabulário.
+2. `StudyContext.tsx` carrega o estado salvo na chave `@eng4u:estado-estudo:v1` via `storageService.ts`.
+3. O aluno navega pelos módulos, capítulos e lições, e ao abrir uma aula no leitor o status passa para `EM_ANDAMENTO`.
+4. Durante a prática ou revisão, `exerciseEngine.ts` valida múltipla escolha pelo ID da alternativa e lacunas após normalização de texto.
+5. Ao concluir a última questão da rodada, as tentativas e o resumo da execução são gravados localmente e os indicadores de progresso são recalculados.
 
-1. O aluno seleciona um módulo, capítulo e lição.
-2. O aplicativo consulta o conteúdo em JSON e apresenta a lição.
-3. O aluno acessa os exercícios e envia uma resposta.
-4. A lógica local compara a resposta com o gabarito.
-5. O aplicativo apresenta o feedback e registra a tentativa.
-6. Os registros são utilizados para apresentar o progresso e o desempenho.
+## Decisões técnicas adotadas
 
-## Decisões previstas
-
-- As funções principais não dependerão de uma API externa.
-- O conteúdo incluído no dispositivo estará disponível para leitura e prática offline.
-- A busca e a correção dos exercícios serão executadas localmente.
-- As alternativas poderão ser embaralhadas sem alterar seus gabaritos.
-- Uma fonte remota para distribuição de conteúdo poderá ser considerada posteriormente, sem impedir o uso do conteúdo já disponível offline.
-
-## Definições pendentes
-
-- Framework de desenvolvimento.
-- Tecnologia de persistência local.
-- Formato detalhado do conteúdo JSON.
-- Regras de conclusão das lições e cálculo dos indicadores.
-- Estratégia de atualização do material didático.
-
-## Limites
-
-Esta arquitetura descreve a solução planejada. O protótipo visual não comprova a implementação do armazenamento, da busca, da validação ou do funcionamento offline.
+- Operação sem dependência de API externa para leitura, busca, prática e acompanhamento.
+- Separação entre dados estáticos do curso (`conteudo.json`) e histórico local do estudante (`AsyncStorage`), ligados por identificadores estáveis (`lic-01`, `exe-10`, etc.).
+- Cálculo de taxa de acertos ponderado pelo total de questões respondidas na última prática completa de cada lição, mantendo os treinos de revisão separados da conclusão oficial das aulas.

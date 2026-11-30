@@ -1,114 +1,101 @@
-# ENG4U
-Plataforma de ensino do Abrindo Portas 🔑
+# ENG4U: Plataforma Mobile do Projeto Abrindo Portas
 
-Aplicativo mobile proposto para apoiar o projeto de extensão **Abrindo Portas: Inglês para todos**, da **Universidade Tecnológica Federal do Paraná — Campus Cornélio Procópio**.
+Aplicativo mobile desenvolvido em **React Native + Expo + TypeScript** para apoiar o projeto de extensão **Abrindo Portas: Inglês para todos** da **UTFPR, Câmpus Cornélio Procópio**, na disciplina **Certificadora de Competência 2** (Engenharia de Computação).
 
-Projeto desenvolvido na disciplina **Certificadora de Competência 2**, do curso de Engenharia de Computação.
+O aplicativo permite estudar 12 lições organizadas em módulos e capítulos, pesquisar vocabulário e regras gramaticais por busca binária e textual, praticar 36 exercícios (múltipla escolha e preenchimento de lacunas) com correção local na hora, fazer revisões sorteadas com Fisher-Yates e acompanhar o progresso salvo offline no aparelho via `AsyncStorage`.
 
-## Sobre o projeto
+---
 
-O Abrindo Portas busca democratizar o acesso ao aprendizado de inglês para a comunidade e conta com a produção de apostilas didáticas.
+## Como instalar e executar localmente
 
-Nossa proposta é transformar esse conteúdo em uma experiência de estudo interativa, permitindo que os alunos revisem as lições, pratiquem exercícios e acompanhem seu progresso fora da sala de aula.
+### Pré-requisitos
+- **Node.js** 20+ e **npm**
+- Celular Android com **Expo Go** (opcional, para testar no aparelho) ou navegador atualizado
 
-O aplicativo complementará as atividades do projeto de extensão, mantendo o alinhamento com seu material didático.
+### Comandos
 
-## Objetivo
+```bash
+cd mobile
+npm install
 
-Desenvolver um aplicativo mobile, inicialmente para Android, que organize o conteúdo das apostilas e ofereça recursos de estudo autônomo, com prioridade para leitura e prática offline.
+# Checagem de tipos e testes unitários automatizados
+npm run typecheck
+npm test
 
-## Funcionalidades previstas
+# Executar na rede Wi-Fi local (Expo Go no Android)
+npm run start:lan
 
-- **Leitor de conteúdo:** teoria, vocabulário, regras gramaticais e exemplos.
-- **Organização didática:** navegação por módulos, capítulos e lições.
-- **Busca local:** pesquisa de vocabulários, traduções e regras gramaticais.
-- **Exercícios interativos:** múltipla escolha e preenchimento de lacunas.
-- **Correção imediata:** validação das respostas no dispositivo.
-- **Revisão por capítulo:** quizzes com variação de questões e alternativas.
-- **Acompanhamento:** registro de progresso e desempenho.
-- **Persistência local:** manutenção dos registros após fechar o aplicativo.
+# Executar via túnel (caso o Wi-Fi bloqueie conexão entre aparelhos)
+npm run start:tunnel
 
-## Situação atual
+# Executar direto no navegador do computador
+npm run web
+```
 
-O projeto está na etapa de documentação e preparação para implementação.
+> Não há tela de login ou senha: todo o conteúdo e histórico ficam armazenados localmente no dispositivo. Na aba **Progresso**, o botão *Preencher exemplo* permite carregar dados de demonstração para testes rápidos.
 
-| Parte | Situação |
-|---|---|
-| Planejamento e definição do escopo | Elaborados |
-| Protótipo das interfaces | Elaborado |
-| Arquitetura e diagrama de classes | Propostos |
-| Implementação do aplicativo Android | Pendente |
-| Estruturação e integração do conteúdo oficial | Pendente |
-| Persistência e lógica dos exercícios | Pendentes |
-| Testes da versão funcional | Pendentes |
+---
 
-As telas do protótipo utilizam conteúdo e resultados ilustrativos. Elas representam a experiência planejada e não comprovam a implementação das funcionalidades.
+## Estrutura do repositório
 
-## Arquitetura proposta
+- [`docs/`](./docs/) - Documentação técnica, diagramas, relatórios e capturas de tela
+  - [`Relatorio_Final_ENG4U.pdf`](./docs/Relatorio_Final_ENG4U.pdf) - Relatório final da equipe em formato acadêmico
+  - [`requisitos.md`](./docs/requisitos.md) - Requisitos funcionais, não funcionais e decisões técnicas
+  - [`estrutura-conteudo.md`](./docs/estrutura-conteudo.md) - Especificação do formato JSON e regras de integridade
+  - [`regras-exercicios.md`](./docs/regras-exercicios.md) - Regras de correção, normalização, notas e sorteio
+  - [`testes-usabilidade.md`](./docs/testes-usabilidade.md) - Plano e registro dos testes executados
+  - [`planejamento/`](./docs/planejamento/) - Documentos iniciais de planejamento e cronograma
+  - [`diagramas/`](./docs/diagramas/) - [`arquitetura.md`](./docs/diagramas/arquitetura.md) e [`classes.md`](./docs/diagramas/classes.md)
+  - [`prototipo/`](./docs/prototipo/) - [`README.md`](./docs/prototipo/README.md) e telas originais do Figma
+  - [`prints/`](./docs/prints/) - Capturas padronizadas das telas implementadas e do terminal de testes
+- [`mobile/`](./mobile/) - Código-fonte do aplicativo React Native + Expo
+  - [`App.tsx`](./mobile/App.tsx) - Carregamento de fontes e controle central de navegação (abas e pilha)
+  - [`src/types/`](./mobile/src/types/) - Contratos e tipos de domínio ([`domain.ts`](./mobile/src/types/domain.ts))
+  - [`src/data/`](./mobile/src/data/) - Base local de aulas e exercícios ([`conteudo.json`](./mobile/src/data/conteudo.json))
+  - [`src/services/`](./mobile/src/services/) - Árvore de dados, busca binária/textual, validação, Fisher-Yates e `AsyncStorage`
+  - [`src/context/`](./mobile/src/context/) - Provedor reativo de estado ([`StudyContext.tsx`](./mobile/src/context/StudyContext.tsx))
+  - [`src/components/`](./mobile/src/components/) - Componentes visuais base e SVG da chave ([`AppPrimitives.tsx`](./mobile/src/components/AppPrimitives.tsx))
+  - [`src/screens/`](./mobile/src/screens/) - Telas de navegação, leitura, busca, prática, revisão e progresso
+  - [`src/__tests__/`](./mobile/src/__tests__/) - Suíte automatizada de testes ([`eng4u.test.ts`](./mobile/src/__tests__/eng4u.test.ts))
+  - [`scripts/`](./mobile/scripts/) - Utilitário de detecção de IP local ([`start-lan.mjs`](./mobile/scripts/start-lan.mjs))
 
-O aplicativo será organizado em três partes:
+---
 
-| Parte | Responsabilidade |
-|---|---|
-| Interface | Apresentar conteúdos, exercícios, busca, revisão e progresso |
-| Lógica local | Consultar conteúdos, validar respostas, calcular desempenho e organizar revisões |
-| Dados | Disponibilizar conteúdo em JSON e persistir progresso e tentativas localmente |
+## Guia de navegação por integrante (apresentação e código)
 
-As funções principais não dependerão inicialmente de um servidor externo. O conteúdo disponível no dispositivo poderá ser utilizado para leitura e prática offline.
+Links diretos para os documentos, módulos de código e capturas de tela trabalhados por cada integrante da equipe:
 
-O framework e a tecnologia de persistência ainda precisam ser confirmados pela equipe.
+### 1. Thiago Guilherme Curo Molina (RA: 2525534)
+*Gestão técnica, arquitetura em camadas, contratos de domínio, navegação central e estado global.*
 
-## Aplicação de algoritmos e estruturas de dados
+- **Documentação:** [`requisitos.md`](./docs/requisitos.md) · [`arquitetura.md`](./docs/diagramas/arquitetura.md) · [`Relatorio_Final_ENG4U.pdf`](./docs/Relatorio_Final_ENG4U.pdf)
+- **Código-fonte:** [`domain.ts`](./mobile/src/types/domain.ts) · [`StudyContext.tsx`](./mobile/src/context/StudyContext.tsx) · [`App.tsx`](./mobile/App.tsx) · [`start-lan.mjs`](./mobile/scripts/start-lan.mjs)
+- **Diagramas e prints:** [`arquitetura.jpg`](./docs/diagramas/arquitetura.jpg) · [`classes.png`](./docs/diagramas/classes.png) · [`tela-inicio.png`](./docs/prints/tela-inicio.png)
 
-- **Listas e dicionários:** organização dos conteúdos e exercícios.
-- **Hierarquia lógica em árvore:** relação entre módulos, capítulos, lições e exercícios.
-- **Busca textual:** localização de conteúdos no material disponível.
-- **Lógica condicional:** validação de respostas e controle dos estados das atividades.
-- **Cálculos de desempenho:** quantidade e percentual de acertos.
-- **Aleatoriedade:** embaralhamento de alternativas e seleção de itens para revisão.
+### 2. Mateus Rodrigues Meretica (RA: 2503700)
+*Estruturação do conteúdo JSON, validação e árvore hierárquica em memória e motor de busca local.*
 
-## Documentação
+- **Documentação:** [`estrutura-conteudo.md`](./docs/estrutura-conteudo.md)
+- **Código-fonte:** [`conteudo.json`](./mobile/src/data/conteudo.json) · [`contentTree.ts`](./mobile/src/services/contentTree.ts) · [`searchEngine.ts`](./mobile/src/services/searchEngine.ts) · [`SearchScreen.tsx`](./mobile/src/screens/SearchScreen.tsx)
+- **Prints:** [`tela-busca.png`](./docs/prints/tela-busca.png)
 
-- [Planejamento e cronograma](docs/planejamento/)
-- [Requisitos do sistema](docs/requisitos.md)
-- [Diagramas da arquitetura e modelagem](docs/diagramas/)
-- [Telas e referência do protótipo](docs/prototipo/)
-- [Estrutura proposta do conteúdo](docs/estrutura-conteudo.md)
-- [Regras propostas para exercícios e progresso](docs/regras-exercicios.md)
-- [Roteiro de testes de usabilidade](docs/testes-usabilidade.md)
+### 3. Felipe Xavier Lorevice (RA: 2525402)
+*Validação de respostas, normalização de texto, embaralhamento Fisher-Yates, cálculos de nota e persistência local.*
 
-## Cronograma de referência
+- **Documentação:** [`regras-exercicios.md`](./docs/regras-exercicios.md)
+- **Código-fonte:** [`exerciseEngine.ts`](./mobile/src/services/exerciseEngine.ts) · [`storageService.ts`](./mobile/src/services/storageService.ts) · [`eng4u.test.ts`](./mobile/src/__tests__/eng4u.test.ts)
+- **Prints:** [`testes-terminal.png`](./docs/prints/testes-terminal.png) · [`tela-resultado.png`](./docs/prints/tela-resultado.png) · [`tela-progresso.png`](./docs/prints/tela-progresso.png)
 
-| Sprint | Período de 2026 | Atividades planejadas |
-|---|---|---|
-| 1 — Modelagem e setup | 17/09 a 29/09 | Escolha do framework, prototipação e estruturação do conteúdo em JSON |
-| 2 — Motor de dados e interface base | 30/09 a 13/10 | Navegação, leitura dos dados e interface do leitor |
-| 3 — Exercícios e algoritmos | 14/10 a 27/10 | Validação de respostas, busca textual e interface dos exercícios |
-| 4 — Progresso e refinamento | 28/10 a 10/11 | Persistência, embaralhamento e refinamento visual |
-| 5 — Testes e entrega | 11/11 a 29/11 | Testes, correções, geração da versão final e apresentação |
+### 4. Daniella Lima de Oliveira (RA: 2678080)
+*Prototipação das telas, identidade visual (Montserrat e SVG), componentes compartilhados, Home, Módulos e Leitor.*
 
-Este é o cronograma original de referência. As datas não indicam conclusão automática das atividades; pendências e reprogramações devem ser registradas conforme o andamento real.
+- **Documentação:** [`docs/prototipo/README.md`](./docs/prototipo/README.md)
+- **Código-fonte:** [`chave-logo.svg`](./mobile/assets/chave-logo.svg) · [`PrototypeIcons.ts`](./mobile/src/components/PrototypeIcons.ts) · [`theme.ts`](./mobile/src/theme/theme.ts) · [`AppPrimitives.tsx`](./mobile/src/components/AppPrimitives.tsx) · [`HomeScreen.tsx`](./mobile/src/screens/HomeScreen.tsx) · [`ModulesScreen.tsx`](./mobile/src/screens/ModulesScreen.tsx) · [`ModuleDetailScreen.tsx`](./mobile/src/screens/ModuleDetailScreen.tsx) · [`LessonReaderScreen.tsx`](./mobile/src/screens/LessonReaderScreen.tsx)
+- **Prints:** [`tela-inicio.png`](./docs/prints/tela-inicio.png) · [`tela-modulos.png`](./docs/prints/tela-modulos.png) · [`tela-capitulos-licoes.png`](./docs/prints/tela-capitulos-licoes.png) · [`tela-leitor.png`](./docs/prints/tela-leitor.png)
 
-## Equipe
+### 5. Claudinei Soares Junior (RA: 2475375)
+*Telas de exercícios interativos, feedback imediato, resultado, seleção de revisão por capítulo, painel de progresso e testes.*
 
-| Integrante | Responsabilidade prevista no planejamento |
-|---|---|
-| Thiago Guilherme Curo Molina | Gestão, arquitetura, revisão de código e suporte técnico |
-| Mateus Rodrigues Meretica | Lógica, estrutura de dados e persistência |
-| Felipe Xavier Lorevice | Lógica, estrutura de dados e persistência |
-| Daniella Lima de Oliveira | Interface, integração, organização do conteúdo e usabilidade |
-| Claudinei Soares Junior | Interface, integração, organização do conteúdo e usabilidade |
-
-As responsabilidades podem envolver colaboração entre os integrantes. As contribuições realizadas serão registradas nos documentos e no histórico do repositório.
-
-## Execução
-
-Ainda não há uma versão funcional do aplicativo Android disponível neste repositório.
-
-As instruções de instalação, configuração e execução serão acrescentadas junto à implementação.
-
-## Material didático
-
-A estrutura definitiva das lições seguirá as apostilas disponibilizadas pelo projeto de extensão.
-
-Os exemplos usados na prototipação são demonstrativos e não devem ser confundidos com o conteúdo oficial. Na incorporação do material, serão preservados os créditos e as condições de uso informadas pelo projeto.
+- **Documentação:** [`testes-usabilidade.md`](./docs/testes-usabilidade.md)
+- **Código-fonte:** [`ExerciseSessionScreen.tsx`](./mobile/src/screens/ExerciseSessionScreen.tsx) · [`ResultScreen.tsx`](./mobile/src/screens/ResultScreen.tsx) · [`ChapterReviewSelectScreen.tsx`](./mobile/src/screens/ChapterReviewSelectScreen.tsx) · [`ProgressScreen.tsx`](./mobile/src/screens/ProgressScreen.tsx)
+- **Prints:** [`tela-revisao.png`](./docs/prints/tela-revisao.png) · [`tela-exercicios.png`](./docs/prints/tela-exercicios.png) · [`tela-lacuna.png`](./docs/prints/tela-lacuna.png) · [`tela-feedback-acerto.png`](./docs/prints/tela-feedback-acerto.png) · [`tela-feedback-erro.png`](./docs/prints/tela-feedback-erro.png) · [`tela-resultado.png`](./docs/prints/tela-resultado.png) · [`tela-progresso.png`](./docs/prints/tela-progresso.png)

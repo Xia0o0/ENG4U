@@ -1,80 +1,38 @@
-# Diagrama de classes proposto — Abrindo Portas
+# Diagrama de classes: ENG4U (Abrindo Portas)
 
-**Status:** modelagem proposta; implementação pendente.
+**Status:** modelagem implementada em [`mobile/src/types/domain.ts`](../../mobile/src/types/domain.ts).
 
 ## Objetivo
 
-Representar a organização do conteúdo didático e os registros locais de estudo do aluno.
-
-O modelo é independente do framework escolhido e não significa que todas as classes serão convertidas em tabelas de banco de dados.
+Representar as entidades do conteúdo didático em JSON e os registros locais de estudo do aluno no dispositivo.
 
 ## Diagrama
 
-![Diagrama de classes proposto](classes.png)
+![Diagrama de classes](./classes.png)
 
-## Responsabilidades das classes
+## Classes e interfaces implementadas
 
-| Classe | Responsabilidade |
+| Entidade | Responsabilidade |
 |---|---|
-| Modulo | Agrupar capítulos e definir sua posição na sequência didática. |
-| Capitulo | Agrupar lições relacionadas a um tema. |
-| Licao | Disponibilizar conteúdo de estudo e seus exercícios. |
-| Exercicio | Definir enunciado, tipo de atividade, explicação e respostas aceitas quando aplicável. |
-| Alternativa | Representar uma opção de resposta de um exercício de múltipla escolha. |
-| ProgressoLicao | Registrar o estado de estudo da lição e a última atualização. |
-| Tentativa | Registrar uma resposta enviada, sua correção e o momento do envio. |
+| `Modulo` | Agrupa capítulos de uma etapa do curso e define sua ordem e tema visual. |
+| `Capitulo` | Agrupa lições de um mesmo assunto dentro do módulo. |
+| `Licao` | Reúne objetivo, explicação, tabela de consulta, regra rápida, vocabulário, exemplos e exercícios. |
+| `Exercicio` | Define enunciado, tipo (`MULTIPLA_ESCOLHA` ou `LACUNA`), dica opcional, explicação e gabaritos. |
+| `Alternativa` | Representa cada opção de resposta de um exercício de múltipla escolha com ID próprio. |
+| `ProgressoLicao` | Registra o estado da lição (`NAO_INICIADA`, `EM_ANDAMENTO` ou `CONCLUIDA`) e a data de atualização. |
+| `Tentativa` | Registra uma resposta válida enviada pelo aluno, indicando acerto ou erro e horário. |
+| `ExecucaoAtividade` | Registra uma rodada concluída de prática de lição ou revisão de capítulo com total de questões e acertos. |
 
 ## Relacionamentos
 
-- Um módulo contém um ou mais capítulos.
-- Cada capítulo pertence a um módulo e contém uma ou mais lições.
-- Cada lição pertence a um capítulo e pode oferecer exercícios.
-- Cada exercício pertence a uma lição.
-- Um exercício de múltipla escolha possui alternativas.
-- Um exercício de lacuna utiliza respostas aceitas e não precisa de alternativas.
-- Cada lição pode ter um registro local de progresso.
-- Cada exercício pode receber várias tentativas.
+- Um `Modulo` contém um ou mais `Capitulo`.
+- Cada `Capitulo` pertence a um módulo e contém uma ou mais `Licao`.
+- Cada `Licao` pertence a um capítulo e possui uma lista de `Exercicio`.
+- Exercícios do tipo `MULTIPLA_ESCOLHA` possuem `Alternativa`; exercícios do tipo `LACUNA` utilizam a lista `respostasAceitas`.
+- Os registros de `ProgressoLicao`, `Tentativa` e `ExecucaoAtividade` ficam salvos localmente e referenciam lições e exercícios pelos seus identificadores textuais.
 
-## Regras propostas
+## Regras de domínio refletidas no modelo
 
-### Tipos de exercício
-
-O atributo `tipo` distinguirá:
-
-- `MULTIPLA_ESCOLHA`
-- `LACUNA`
-
-Para múltipla escolha, a correção utilizará a alternativa selecionada e seu identificador, sem depender da posição apresentada na tela.
-
-Para lacunas, a correção utilizará a lista `respostasAceitas`. As regras de normalização do texto serão detalhadas na documentação dos exercícios.
-
-### Progresso
-
-O atributo `status` poderá assumir:
-
-- `NAO_INICIADA`
-- `EM_ANDAMENTO`
-- `CONCLUIDA`
-
-O momento de transição entre esses estados será definido pela equipe. Concluir uma atividade não significa necessariamente acertar todas as questões.
-
-### Tentativas e desempenho
-
-Cada tentativa estará associada ao exercício respondido.
-
-A quantidade e o percentual de acertos serão calculados a partir dos registros, conforme a política de tentativas adotada pela equipe.
-
-Em múltipla escolha, `respostaEnviada` armazenará o identificador da alternativa. Em lacunas, armazenará o texto enviado.
-
-## Persistência
-
-- Módulos, capítulos, lições, exercícios e alternativas serão representados no conteúdo JSON.
-- Progresso e tentativas serão armazenados localmente.
-- Os registros persistidos utilizarão identificadores estáveis para referenciar lições e exercícios.
-- O modelo considera um contexto de estudo local, sem cadastro ou autenticação no MVP.
-
-## Observações
-
-Os tipos apresentados são conceituais e serão adaptados à linguagem escolhida.
-
-Este é um modelo inicial do domínio. Serviços de busca, validação e persistência serão detalhados durante a implementação; não estão representados neste diagrama.
+- Na múltipla escolha, `respostaEnviada` guarda o identificador da alternativa selecionada, evitando erros quando as opções são embaralhadas.
+- Nas lacunas, `respostaEnviada` guarda o texto normalizado informado pelo aluno.
+- O modelo opera em contexto local de autoestudo, sem exigir cadastro ou login de usuário no MVP.

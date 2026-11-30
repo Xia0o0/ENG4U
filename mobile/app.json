@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "ENG4U Abrindo Portas",
+    "slug": "eng4u-abrindo-portas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "primaryColor": "#1B1B3A",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "br.edu.utfpr.cp.eng4u"
+    },
+    "android": {
+      "package": "br.edu.utfpr.cp.eng4u",
+      "adaptiveIcon": {
+        "backgroundColor": "#1B1B3A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    }
+  }
+}

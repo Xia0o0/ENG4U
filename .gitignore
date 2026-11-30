@@ -1,0 +1,60 @@
+# Dependencias
+node_modules/
+mobile/node_modules/
+
+# Caches e builds Expo / Metro / TypeScript / Testes
+.expo/
+mobile/.expo/
+dist/
+mobile/dist/
+web-build/
+mobile/web-build/
+.metro-health-check*
+mobile/.metro-health-check*
+coverage/
+mobile/coverage/
+.jest/
+*.tsbuildinfo
+mobile/expo-env.d.ts
+
+# Pastas nativas geradas localmente
+mobile/android/
+mobile/ios/
+mobile/.kotlin/
+
+# Logs e variaveis locais
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.env
+.env*.local
+mobile/.env*.local
+
+# Arquivos de sistema operacional e IDEs
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Configuracoes locais de assistentes
+.agent/
+.agents/
+.cursor/
+.cursorrules
+.gemini/
+CLAUDE.md
+AGENTS.md
+
+# Certificados e chaves Android/iOS
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.orig.*

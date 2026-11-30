@@ -1,0 +1,877 @@
+{
+  "versaoEstrutura": 1,
+  "versaoConteudo": "abrindo-portas-2026-1",
+  "demonstrativo": false,
+  "modulos": [
+    {
+      "id": "mod-01",
+      "titulo": "Primeiros passos",
+      "descricao": "Saudações, apresentações e frases simples.",
+      "temaCor": "amber",
+      "ordem": 1,
+      "capitulos": [
+        {
+          "id": "cap-01",
+          "titulo": "Comunicação inicial",
+          "resumoTopicos": "Greetings e Personal information",
+          "ordem": 1,
+          "licoes": [
+            {
+              "id": "lic-01",
+              "titulo": "Greetings and introductions",
+              "subtitulo": "Saudações e apresentações",
+              "ordem": 1,
+              "objetivo": "Cumprimentar pessoas ao longo do dia e dizer seu nome em inglês.",
+              "tituloExplicacao": "Cumprimentos do dia a dia",
+              "conteudo": "Em inglês, os cumprimentos mudam conforme o horário. Para dizer seu nome em uma conversa rápida, basta usar My name is... ou I'm..., e responder com Nice to meet you.",
+              "tabelaReferencia": [
+                { "chave": "Good morning", "valor": "Bom dia" },
+                { "chave": "Good afternoon", "valor": "Boa tarde" },
+                { "chave": "Good evening", "valor": "Boa noite (ao chegar)" },
+                { "chave": "Good night", "valor": "Boa noite (na saída)" },
+                { "chave": "Nice to meet you", "valor": "Prazer em conhecer" }
+              ],
+              "regraRapida": {
+                "titulo": "Good evening e Good night",
+                "texto": "Fale Good evening quando encontrar alguém à noite. Guarde Good night para a hora de ir embora ou dormir."
+              },
+              "vocabulario": [
+                { "termo": "hello", "traducao": "olá" },
+                { "termo": "good morning", "traducao": "bom dia" },
+                { "termo": "nice to meet you", "traducao": "prazer em conhecer você" },
+                { "termo": "goodbye", "traducao": "tchau / até logo" }
+              ],
+              "exemplos": [
+                { "ingles": "Hello! My name is Ana.", "traducao": "Olá! Meu nome é Ana." },
+                { "ingles": "Good morning, teacher!", "traducao": "Bom dia, professor(a)!" },
+                { "ingles": "Nice to meet you, Lucas.", "traducao": "Prazer em conhecer você, Lucas." },
+                { "ingles": "See you tomorrow!", "traducao": "Até amanhã!" }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-01",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "O que dizemos ao chegar a um lugar à noite?",
+                  "explicacao": "Na chegada à noite usamos Good evening. Good night fica só para a despedida.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-01-a", "texto": "Good evening", "correta": true },
+                    { "id": "alt-01-b", "texto": "Good night", "correta": false },
+                    { "id": "alt-01-c", "texto": "Good morning", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-02",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete: Nice to ___ you!",
+                  "dica": "Verbo que significa conhecer ou encontrar.",
+                  "explicacao": "A frase completa é Nice to meet you (Prazer em conhecer você).",
+                  "respostasAceitas": ["meet"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-03",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Complete: Good ___, class! It is 8:00 AM.",
+                  "explicacao": "Às 8h da manhã usamos Good morning.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-03-a", "texto": "morning", "correta": true },
+                    { "id": "alt-03-b", "texto": "afternoon", "correta": false },
+                    { "id": "alt-03-c", "texto": "night", "correta": false }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lic-02",
+              "titulo": "Personal information",
+              "subtitulo": "Informações pessoais",
+              "ordem": 2,
+              "objetivo": "Perguntar e responder nome, sobrenome e cidade de origem.",
+              "tituloExplicacao": "Falando sobre você",
+              "conteudo": "Logo nas primeiras conversas, perguntas como What is your name? e Where are you from? ajudam a contar quem você é e de onde veio.",
+              "tabelaReferencia": [
+                { "chave": "What's your name?", "valor": "Qual é o seu nome?" },
+                { "chave": "Where are you from?", "valor": "De onde você é?" },
+                { "chave": "I am from Brazil", "valor": "Eu sou do Brasil" },
+                { "chave": "first name / last name", "valor": "nome / sobrenome" }
+              ],
+              "regraRapida": {
+                "titulo": "Falando sua origem com from",
+                "texto": "Para dizer seu país ou cidade, use I am from + lugar. Exemplo: I am from Cornélio Procópio."
+              },
+              "vocabulario": [
+                { "termo": "name", "traducao": "nome" },
+                { "termo": "last name", "traducao": "sobrenome" },
+                { "termo": "from", "traducao": "de (origem)" },
+                { "termo": "city", "traducao": "cidade" }
+              ],
+              "exemplos": [
+                { "ingles": "What is your last name?", "traducao": "Qual é o seu sobrenome?" },
+                { "ingles": "I am from Paraná.", "traducao": "Eu sou do Paraná." },
+                { "ingles": "Her first name is Júlia.", "traducao": "O primeiro nome dela é Júlia." },
+                { "ingles": "Where are you from?", "traducao": "De onde você é?" }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-04",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Complete: Where are you ___?",
+                  "explicacao": "Usamos from para perguntar de onde alguém vem: Where are you from?",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-04-a", "texto": "from", "correta": true },
+                    { "id": "alt-04-b", "texto": "name", "correta": false },
+                    { "id": "alt-04-c", "texto": "for", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-05",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete: ___ is your first name?",
+                  "dica": "Palavra usada para perguntar 'qual' ou 'o que'.",
+                  "explicacao": "Para perguntar o nome, começamos com What: What is your first name?",
+                  "respostasAceitas": ["what"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-06",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Como se diz 'sobrenome' em inglês?",
+                  "explicacao": "Last name (ou surname) quer dizer sobrenome.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-06-a", "texto": "Last name", "correta": true },
+                    { "id": "alt-06-b", "texto": "First name", "correta": false },
+                    { "id": "alt-06-c", "texto": "Nickname", "correta": false }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cap-02",
+          "titulo": "Construindo frases",
+          "resumoTopicos": "Subject pronouns e Verb to be",
+          "ordem": 2,
+          "licoes": [
+            {
+              "id": "lic-03",
+              "titulo": "Subject pronouns",
+              "subtitulo": "Pronomes pessoais",
+              "ordem": 1,
+              "objetivo": "Conhecer os pronomes pessoais e usar cada um como sujeito da frase.",
+              "tituloExplicacao": "Pronomes de sujeito",
+              "conteudo": "Em inglês, quase toda frase pede um sujeito antes do verbo. Os pronomes I, you, he, she, it, we e they entram no lugar do nome de pessoas, objetos ou lugares.",
+              "tabelaReferencia": [
+                { "chave": "I / You", "valor": "eu / você, vocês" },
+                { "chave": "He / She", "valor": "ele / ela" },
+                { "chave": "It", "valor": "ele, ela (coisa ou animal)" },
+                { "chave": "We", "valor": "nós" },
+                { "chave": "They", "valor": "eles, elas" }
+              ],
+              "regraRapida": {
+                "titulo": "Quando usar It e They",
+                "texto": "It vale para um objeto, lugar ou animal no singular. No plural, usamos They tanto para pessoas quanto para coisas."
+              },
+              "vocabulario": [
+                { "termo": "I", "traducao": "eu (sempre maiúsculo)" },
+                { "termo": "they", "traducao": "eles / elas" },
+                { "termo": "we", "traducao": "nós" },
+                { "termo": "it", "traducao": "ele / ela para coisas" }
+              ],
+              "exemplos": [
+                { "ingles": "Maria is here. She is my friend.", "traducao": "Maria está aqui. Ela é minha amiga." },
+                { "ingles": "The book is new. It is good.", "traducao": "O livro é novo. Ele é bom." },
+                { "ingles": "Pedro and I study together. We like English.", "traducao": "Pedro e eu estudamos juntos. Nós gostamos de inglês." },
+                { "ingles": "The books are on the table. They are ours.", "traducao": "Os livros estão na mesa. Eles são nossos." }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-07",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Qual pronome substitui 'The notebook'?",
+                  "explicacao": "Como the notebook é um objeto no singular, usamos It.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-07-a", "texto": "It", "correta": true },
+                    { "id": "alt-07-b", "texto": "He", "correta": false },
+                    { "id": "alt-07-c", "texto": "They", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-08",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete: Carla and I are students. ___ study at UTFPR.",
+                  "dica": "Pronome que significa 'nós'.",
+                  "explicacao": "Carla and I equivale a nós, então usamos We.",
+                  "respostasAceitas": ["we"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-09",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Qual pronome substitui 'My parents'?",
+                  "explicacao": "No plural (meus pais), usamos They.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-09-a", "texto": "They", "correta": true },
+                    { "id": "alt-09-b", "texto": "She", "correta": false },
+                    { "id": "alt-09-c", "texto": "It", "correta": false }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lic-04",
+              "titulo": "Verb to be",
+              "subtitulo": "Am, is e are",
+              "ordem": 2,
+              "objetivo": "Usar am, is e are em frases afirmativas simples.",
+              "tituloExplicacao": "O verbo to be",
+              "conteudo": "Em inglês, o verbo to be significa ser ou estar. Ele muda de forma de acordo com o sujeito da frase.",
+              "tabelaReferencia": [
+                { "chave": "I", "valor": "am" },
+                { "chave": "You", "valor": "are" },
+                { "chave": "He / She / It", "valor": "is" },
+                { "chave": "We", "valor": "are" },
+                { "chave": "They", "valor": "are" }
+              ],
+              "regraRapida": {
+                "titulo": "Formas do verbo to be",
+                "texto": "Use am com I, is com he, she e it, e are com you, we e they."
+              },
+              "vocabulario": [
+                { "termo": "to be", "traducao": "ser ou estar" },
+                { "termo": "student", "traducao": "estudante" },
+                { "termo": "teacher", "traducao": "professor(a)" },
+                { "termo": "happy", "traducao": "feliz" }
+              ],
+              "exemplos": [
+                { "ingles": "I am a student.", "traducao": "Eu sou estudante." },
+                { "ingles": "She is a teacher.", "traducao": "Ela é professora." },
+                { "ingles": "They are happy.", "traducao": "Eles estão felizes." },
+                { "ingles": "We are at school.", "traducao": "Nós estamos na escola." }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-10",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Complete: I ___ a student.",
+                  "explicacao": "Com o pronome I, usamos sempre am.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-10-a", "texto": "am", "correta": true },
+                    { "id": "alt-10-b", "texto": "is", "correta": false },
+                    { "id": "alt-10-c", "texto": "are", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-11",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete: She ___ a teacher.",
+                  "dica": "Pense na forma usada com she.",
+                  "explicacao": "Com he, she e it, a forma certa é is.",
+                  "respostasAceitas": ["is"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-12",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Complete: They ___ happy today.",
+                  "explicacao": "Com you, we e they, usamos are.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-12-a", "texto": "are", "correta": true },
+                    { "id": "alt-12-b", "texto": "is", "correta": false },
+                    { "id": "alt-12-c", "texto": "am", "correta": false }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod-02",
+      "titulo": "Inglês no cotidiano",
+      "descricao": "Pessoas, objetos, números, dias e meses.",
+      "temaCor": "green",
+      "ordem": 2,
+      "capitulos": [
+        {
+          "id": "cap-03",
+          "titulo": "Pessoas e objetos",
+          "resumoTopicos": "Family and friends e Everyday objects",
+          "ordem": 1,
+          "licoes": [
+            {
+              "id": "lic-05",
+              "titulo": "Family and friends",
+              "subtitulo": "Família, amigos e possessivos",
+              "ordem": 1,
+              "objetivo": "Falar sobre pessoas da família e amigos usando my, your, his e her.",
+              "tituloExplicacao": "Família e posse",
+              "conteudo": "Para falar de familiares e amigos, colocamos palavras como my (meu/minha), your (seu/sua), his (dele) e her (dela) antes do substantivo.",
+              "tabelaReferencia": [
+                { "chave": "mother / father", "valor": "mãe / pai" },
+                { "chave": "sister / brother", "valor": "irmã / irmão" },
+                { "chave": "my / your", "valor": "meu / seu" },
+                { "chave": "his / her", "valor": "dele / dela" }
+              ],
+              "regraRapida": {
+                "titulo": "Diferença entre his e her",
+                "texto": "Use his quando algo pertence a um homem (dele) e her quando pertence a uma mulher (dela)."
+              },
+              "vocabulario": [
+                { "termo": "parents", "traducao": "pais (pai e mãe)" },
+                { "termo": "relatives", "traducao": "parentes" },
+                { "termo": "friend", "traducao": "amigo(a)" },
+                { "termo": "brother", "traducao": "irmão" }
+              ],
+              "exemplos": [
+                { "ingles": "This is my sister.", "traducao": "Esta é minha irmã." },
+                { "ingles": "Paul loves his family.", "traducao": "Paul ama a família dele." },
+                { "ingles": "Ana is with her parents.", "traducao": "Ana está com os pais dela." },
+                { "ingles": "Our friends are in the classroom.", "traducao": "Nossos amigos estão na sala de aula." }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-13",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "O que significa a palavra 'parents' em inglês?",
+                  "explicacao": "Parents quer dizer pai e mãe. Para parentes no geral, a palavra certa é relatives.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-13-a", "texto": "Pais (pai e mãe)", "correta": true },
+                    { "id": "alt-13-b", "texto": "Parentes distantes", "correta": false },
+                    { "id": "alt-13-c", "texto": "Vizinhos", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-14",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete: Julia lives with ___ mother. (a mãe dela)",
+                  "dica": "Palavra usada para dizer 'dela'.",
+                  "explicacao": "Como falamos da mãe da Julia (ela), usamos her.",
+                  "respostasAceitas": ["her"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-15",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Complete: Bruno invited ___ best friend. (o amigo dele)",
+                  "explicacao": "Para indicar algo dele (Bruno), usamos his.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-15-a", "texto": "his", "correta": true },
+                    { "id": "alt-15-b", "texto": "her", "correta": false },
+                    { "id": "alt-15-c", "texto": "she", "correta": false }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lic-06",
+              "titulo": "Everyday objects",
+              "subtitulo": "Objetos comuns e artigos a/an",
+              "ordem": 2,
+              "objetivo": "Nomear objetos da rotina e da sala de aula usando a, an, this e that.",
+              "tituloExplicacao": "Artigos a e an",
+              "conteudo": "Tanto a quanto an significam um ou uma no singular. A escolha depende do som com que a palavra seguinte começa.",
+              "tabelaReferencia": [
+                { "chave": "a + som de consoante", "valor": "a book, a pen" },
+                { "chave": "an + som de vogal", "valor": "an apple, an eraser" },
+                { "chave": "this (perto)", "valor": "este / esta / isto" },
+                { "chave": "that (longe)", "valor": "aquele / aquela / aquilo" }
+              ],
+              "regraRapida": {
+                "titulo": "Quando usar a ou an",
+                "texto": "Use a antes de som de consoante (a notebook) e an antes de som de vogal (an umbrella, an hour)."
+              },
+              "vocabulario": [
+                { "termo": "notebook", "traducao": "caderno" },
+                { "termo": "eraser", "traducao": "borracha" },
+                { "termo": "umbrella", "traducao": "guarda-chuva" },
+                { "termo": "backpack", "traducao": "mochila" }
+              ],
+              "exemplos": [
+                { "ingles": "I have a notebook and a pen.", "traducao": "Eu tenho um caderno e uma caneta." },
+                { "ingles": "Can I borrow an eraser?", "traducao": "Posso pegar uma borracha emprestada?" },
+                { "ingles": "This is my backpack.", "traducao": "Esta é a minha mochila." },
+                { "ingles": "That is an English dictionary.", "traducao": "Aquele é um dicionário de inglês." }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-16",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete com a ou an: She has ___ umbrella.",
+                  "dica": "Repare que umbrella começa com som de vogal.",
+                  "explicacao": "Antes de som de vogal usamos an: an umbrella.",
+                  "respostasAceitas": ["an"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-17",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Complete: There is ___ notebook on the desk.",
+                  "explicacao": "Notebook começa com som de consoante, por isso usamos a.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-17-a", "texto": "a", "correta": true },
+                    { "id": "alt-17-b", "texto": "an", "correta": false },
+                    { "id": "alt-17-c", "texto": "these", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-18",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Como se diz 'borracha' escolar em inglês?",
+                  "explicacao": "Borracha escolar em inglês é eraser.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-18-a", "texto": "eraser", "correta": true },
+                    { "id": "alt-18-b", "texto": "backpack", "correta": false },
+                    { "id": "alt-18-c", "texto": "chair", "correta": false }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cap-04",
+          "titulo": "Informações básicas",
+          "resumoTopicos": "Numbers and age e Days, months and dates",
+          "ordem": 2,
+          "licoes": [
+            {
+              "id": "lic-07",
+              "titulo": "Numbers and age",
+              "subtitulo": "Números e idade",
+              "ordem": 1,
+              "objetivo": "Contar em inglês e dizer a idade usando o verbo to be.",
+              "tituloExplicacao": "Números e idade",
+              "conteudo": "Em inglês não usamos o verbo ter (have) para falar a idade. Dizemos a idade sempre com o verbo to be: I am twenty years old.",
+              "tabelaReferencia": [
+                { "chave": "11 / 12", "valor": "eleven / twelve" },
+                { "chave": "13 / 30", "valor": "thirteen / thirty" },
+                { "chave": "15 / 50", "valor": "fifteen / fifty" },
+                { "chave": "How old are you?", "valor": "Quantos anos você tem?" }
+              ],
+              "regraRapida": {
+                "titulo": "Idade com to be",
+                "texto": "Para falar sua idade, use am, is ou are + número. Exemplo: I am 18 years old (nunca I have 18 years)."
+              },
+              "vocabulario": [
+                { "termo": "how old", "traducao": "quantos anos" },
+                { "termo": "twelve", "traducao": "doze (12)" },
+                { "termo": "twenty", "traducao": "vinte (20)" },
+                { "termo": "years old", "traducao": "anos de idade" }
+              ],
+              "exemplos": [
+                { "ingles": "How old are you?", "traducao": "Quantos anos você tem?" },
+                { "ingles": "I am nineteen years old.", "traducao": "Eu tenho dezenove anos." },
+                { "ingles": "My brother is twelve.", "traducao": "Meu irmão tem doze anos." },
+                { "ingles": "There are thirty students here.", "traducao": "Há trinta alunos aqui." }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-19",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Como se diz 'Eu tenho 18 anos' em inglês?",
+                  "explicacao": "Falamos a idade com o verbo to be: I am 18 years old.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-19-a", "texto": "I am 18 years old.", "correta": true },
+                    { "id": "alt-19-b", "texto": "I have 18 years.", "correta": false },
+                    { "id": "alt-19-c", "texto": "I has 18 years old.", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-20",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete: How ___ are you?",
+                  "dica": "Palavra que acompanha How na pergunta de idade.",
+                  "explicacao": "A pergunta certa para saber a idade é How old are you?",
+                  "respostasAceitas": ["old"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-21",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Como escrevemos o número 12 em inglês?",
+                  "explicacao": "Doze em inglês é twelve (twenty significa 20).",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-21-a", "texto": "twelve", "correta": true },
+                    { "id": "alt-21-b", "texto": "twenty", "correta": false },
+                    { "id": "alt-21-c", "texto": "two", "correta": false }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lic-08",
+              "titulo": "Days, months and dates",
+              "subtitulo": "Dias, meses e preposições in e on",
+              "ordem": 2,
+              "objetivo": "Falar dias da semana, meses do ano e horários de compromissos.",
+              "tituloExplicacao": "Dias, meses e horários",
+              "conteudo": "Dias da semana e meses são escritos sempre com letra maiúscula em inglês. Usamos on antes de dias da semana e in antes de meses.",
+              "tabelaReferencia": [
+                { "chave": "Monday / Wednesday / Friday", "valor": "segunda / quarta / sexta" },
+                { "chave": "Saturday / Sunday", "valor": "sábado / domingo" },
+                { "chave": "on + dia", "valor": "on Monday, on Friday" },
+                { "chave": "in + mês", "valor": "in March, in November" }
+              ],
+              "regraRapida": {
+                "titulo": "Quando usar in, on e at",
+                "texto": "Use in para meses (in July), on para dias da semana (on Tuesday) e at para horas exatas (at 7:00)."
+              },
+              "vocabulario": [
+                { "termo": "Wednesday", "traducao": "quarta-feira" },
+                { "termo": "weekend", "traducao": "fim de semana" },
+                { "termo": "schedule", "traducao": "horário / agenda" },
+                { "termo": "month", "traducao": "mês" }
+              ],
+              "exemplos": [
+                { "ingles": "Our English class is on Saturday.", "traducao": "Nossa aula de inglês é no sábado." },
+                { "ingles": "My birthday is in October.", "traducao": "Meu aniversário é em outubro." },
+                { "ingles": "The class starts at 9:00 AM.", "traducao": "A aula começa às 9h da manhã." },
+                { "ingles": "See you on Monday!", "traducao": "Te vejo na segunda-feira!" }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-22",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete: Our class is ___ Monday.",
+                  "dica": "Preposição usada antes de dias da semana.",
+                  "explicacao": "Antes dos dias da semana usamos on: on Monday.",
+                  "respostasAceitas": ["on"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-23",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Complete: The course finishes ___ November.",
+                  "explicacao": "Antes de meses sozinhos usamos in: in November.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-23-a", "texto": "in", "correta": true },
+                    { "id": "alt-23-b", "texto": "on", "correta": false },
+                    { "id": "alt-23-c", "texto": "at", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-24",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Qual dia da semana vem logo depois de Tuesday?",
+                  "explicacao": "Depois de Tuesday (terça) vem Wednesday (quarta).",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-24-a", "texto": "Wednesday", "correta": true },
+                    { "id": "alt-24-b", "texto": "Thursday", "correta": false },
+                    { "id": "alt-24-c", "texto": "Sunday", "correta": false }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod-03",
+      "titulo": "Rotinas e situações práticas",
+      "descricao": "Hábitos, presente simples e conversas práticas.",
+      "temaCor": "coral",
+      "ordem": 3,
+      "capitulos": [
+        {
+          "id": "cap-05",
+          "titulo": "Hábitos",
+          "resumoTopicos": "Daily routine e Simple present",
+          "ordem": 1,
+          "licoes": [
+            {
+              "id": "lic-09",
+              "titulo": "Daily routine",
+              "subtitulo": "Rotina e frequência",
+              "ordem": 1,
+              "objetivo": "Contar sua rotina e dizer com que frequência faz cada atividade.",
+              "tituloExplicacao": "Falando da rotina",
+              "conteudo": "Para contar o que fazemos no dia a dia, juntamos ações comuns como wake up, have breakfast e go to work com palavras de frequência como always, usually e sometimes.",
+              "tabelaReferencia": [
+                { "chave": "wake up / get up", "valor": "acordar / levantar" },
+                { "chave": "have breakfast", "valor": "tomar café da manhã" },
+                { "chave": "always / usually", "valor": "sempre / geralmente" },
+                { "chave": "sometimes / never", "valor": "às vezes / nunca" }
+              ],
+              "regraRapida": {
+                "titulo": "Onde colocar always, usually e never",
+                "texto": "Eles vêm antes dos verbos comuns (I always study), mas depois do verbo to be (She is always early)."
+              },
+              "vocabulario": [
+                { "termo": "wake up", "traducao": "acordar" },
+                { "termo": "always", "traducao": "sempre" },
+                { "termo": "usually", "traducao": "geralmente" },
+                { "termo": "breakfast", "traducao": "café da manhã" }
+              ],
+              "exemplos": [
+                { "ingles": "I wake up at 6:30 every day.", "traducao": "Eu acordo às 6h30 todos os dias." },
+                { "ingles": "We usually study in the evening.", "traducao": "Nós geralmente estudamos à noite." },
+                { "ingles": "He never drinks coffee at night.", "traducao": "Ele nunca toma café à noite." },
+                { "ingles": "They have lunch at noon.", "traducao": "Eles almoçam ao meio-dia." }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-25",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Em qual frase a palavra 'always' está no lugar certo?",
+                  "explicacao": "Antes de verbos comuns como study, colocamos always antes do verbo: I always study.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-25-a", "texto": "I always study English.", "correta": true },
+                    { "id": "alt-25-b", "texto": "I study always English.", "correta": false },
+                    { "id": "alt-25-c", "texto": "Always I am study English.", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-26",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete: I have ___ at 7:00 AM. (café da manhã)",
+                  "dica": "Nome da primeira refeição do dia em inglês.",
+                  "explicacao": "Tomar café da manhã em inglês é have breakfast.",
+                  "respostasAceitas": ["breakfast"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-27",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Qual palavra significa 'nunca' em inglês?",
+                  "explicacao": "Never quer dizer nunca.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-27-a", "texto": "never", "correta": true },
+                    { "id": "alt-27-b", "texto": "sometimes", "correta": false },
+                    { "id": "alt-27-c", "texto": "usually", "correta": false }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lic-10",
+              "titulo": "Simple present",
+              "subtitulo": "Presente simples afirmativo e negativo",
+              "ordem": 2,
+              "objetivo": "Montar frases afirmativas e negativas sobre hábitos no presente.",
+              "tituloExplicacao": "O presente simples",
+              "conteudo": "Nas frases afirmativas com he, she e it, o verbo ganha -s, -es ou -ies no final. Nas frases negativas, usamos don't ou doesn't antes do verbo sem alteração.",
+              "tabelaReferencia": [
+                { "chave": "I / You / We / They", "valor": "work / don't work" },
+                { "chave": "He / She / It", "valor": "works / doesn't work" },
+                { "chave": "study (he/she)", "valor": "studies" },
+                { "chave": "have (he/she)", "valor": "has" }
+              ],
+              "regraRapida": {
+                "titulo": "He, she e it no Simple Present",
+                "texto": "Na afirmativa o verbo muda (she works). Já na negativa com doesn't, o verbo volta ao normal sem -s (she doesn't work)."
+              },
+              "vocabulario": [
+                { "termo": "work", "traducao": "trabalhar / trabalho" },
+                { "termo": "live", "traducao": "morar / viver" },
+                { "termo": "don't", "traducao": "não (com I, you, we, they)" },
+                { "termo": "doesn't", "traducao": "não (com he, she, it)" }
+              ],
+              "exemplos": [
+                { "ingles": "She works at a hospital.", "traducao": "Ela trabalha em um hospital." },
+                { "ingles": "He studies Engineering.", "traducao": "Ele estuda Engenharia." },
+                { "ingles": "They don't live far from here.", "traducao": "Eles não moram longe daqui." },
+                { "ingles": "Lucas doesn't like soda.", "traducao": "Lucas não gosta de refrigerante." }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-28",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Complete: Marina ___ English every weekend.",
+                  "explicacao": "Com Marina (she), trocamos o -y de study por -ies: studies.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-28-a", "texto": "studies", "correta": true },
+                    { "id": "alt-28-b", "texto": "study", "correta": false },
+                    { "id": "alt-28-c", "texto": "studying", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-29",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete a frase negativa: He ___ work on Sundays.",
+                  "dica": "Negativa usada com he, she e it.",
+                  "explicacao": "Com he, she e it usamos doesn't (ou does not) antes do verbo.",
+                  "respostasAceitas": ["doesn't", "does not"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-30",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Qual destas frases negativas está certa?",
+                  "explicacao": "Depois de doesn't, o verbo fica sem -s: She doesn't live here.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-30-a", "texto": "She doesn't live here.", "correta": true },
+                    { "id": "alt-30-b", "texto": "She doesn't lives here.", "correta": false },
+                    { "id": "alt-30-c", "texto": "She don't live here.", "correta": false }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cap-06",
+          "titulo": "Comunicação prática",
+          "resumoTopicos": "Asking questions e At the café and directions",
+          "ordem": 2,
+          "licoes": [
+            {
+              "id": "lic-11",
+              "titulo": "Asking questions",
+              "subtitulo": "Perguntas com Do, Does e Wh-",
+              "ordem": 1,
+              "objetivo": "Fazer perguntas no presente usando Do, Does, Where, What e When.",
+              "tituloExplicacao": "Perguntas no presente",
+              "conteudo": "Para fazer perguntas no presente, colocamos Do ou Does antes da pessoa. Se houver palavras como Where ou What, elas vêm bem no começo da frase.",
+              "tabelaReferencia": [
+                { "chave": "Do + you/we/they + verbo?", "valor": "Do you speak English?" },
+                { "chave": "Does + he/she/it + verbo?", "valor": "Does she live here?" },
+                { "chave": "Where / When", "valor": "Onde / Quando" },
+                { "chave": "What time / Why", "valor": "Que horas / Por que" }
+              ],
+              "regraRapida": {
+                "titulo": "Ordem das perguntas",
+                "texto": "Monte assim: (Where/What) + Do ou Does + pessoa + verbo. Exemplo: Where do you live?"
+              },
+              "vocabulario": [
+                { "termo": "where", "traducao": "onde" },
+                { "termo": "when", "traducao": "quando" },
+                { "termo": "why", "traducao": "por que (em perguntas)" },
+                { "termo": "speak", "traducao": "falar" }
+              ],
+              "exemplos": [
+                { "ingles": "Do you study in the morning?", "traducao": "Você estuda de manhã?" },
+                { "ingles": "Does Carlos take the bus?", "traducao": "O Carlos pega o ônibus?" },
+                { "ingles": "Where do they work?", "traducao": "Onde eles trabalham?" },
+                { "ingles": "What time does the library open?", "traducao": "Que horas a biblioteca abre?" }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-31",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete: ___ you speak English?",
+                  "dica": "Auxiliar de pergunta usado com you.",
+                  "explicacao": "Com you, abrimos a pergunta com Do: Do you speak English?",
+                  "respostasAceitas": ["do"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-32",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Complete: ___ does your sister work?",
+                  "explicacao": "Where pergunta o lugar: Onde sua irmã trabalha?",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-32-a", "texto": "Where", "correta": true },
+                    { "id": "alt-32-b", "texto": "Who", "correta": false },
+                    { "id": "alt-32-c", "texto": "Are", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-33",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Qual pergunta está escrita do jeito certo?",
+                  "explicacao": "Com he usamos Does no início e o verbo like fica sem -s.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-33-a", "texto": "Does he like coffee?", "correta": true },
+                    { "id": "alt-33-b", "texto": "Do he likes coffee?", "correta": false },
+                    { "id": "alt-33-c", "texto": "Does he likes coffee?", "correta": false }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lic-12",
+              "titulo": "At the café and directions",
+              "subtitulo": "Pedidos e caminhos na cidade",
+              "ordem": 2,
+              "objetivo": "Pedir comidas ou bebidas com educação e perguntar caminhos na rua.",
+              "tituloExplicacao": "Na lanchonete e na rua",
+              "conteudo": "Para fazer um pedido em um café ou restaurante, expressões como I would like... e Can I have..., please? soam bem mais educadas do que I want.",
+              "tabelaReferencia": [
+                { "chave": "I would like...", "valor": "Eu gostaria de..." },
+                { "chave": "How much is it?", "valor": "Quanto custa?" },
+                { "chave": "Turn left / Turn right", "valor": "Vire à esquerda / direita" },
+                { "chave": "Go straight ahead", "valor": "Siga reto" }
+              ],
+              "regraRapida": {
+                "titulo": "Fazendo pedidos com educação",
+                "texto": "Troque I want por I would like ou Can I have..., please? na hora de pedir algo no balcão."
+              },
+              "vocabulario": [
+                { "termo": "excuse me", "traducao": "com licença" },
+                { "termo": "how much", "traducao": "quanto custa" },
+                { "termo": "turn left", "traducao": "vire à esquerda" },
+                { "termo": "next to", "traducao": "ao lado de" }
+              ],
+              "exemplos": [
+                { "ingles": "I would like a cup of coffee, please.", "traducao": "Eu gostaria de uma xícara de café, por favor." },
+                { "ingles": "How much is this sandwich?", "traducao": "Quanto custa este sanduíche?" },
+                { "ingles": "Excuse me, where is the bus stop?", "traducao": "Com licença, onde fica o ponto de ônibus?" },
+                { "ingles": "Go straight ahead and turn right.", "traducao": "Siga reto e vire à direita." }
+              ],
+              "exercicios": [
+                {
+                  "id": "exe-34",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "Qual é um jeito educado de pedir um suco de laranja?",
+                  "explicacao": "I would like..., please é a forma educada mais usada para fazer pedidos.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-34-a", "texto": "I would like an orange juice, please.", "correta": true },
+                    { "id": "alt-34-b", "texto": "Give me juice now.", "correta": false },
+                    { "id": "alt-34-c", "texto": "Where is juice?", "correta": false }
+                  ]
+                },
+                {
+                  "id": "exe-35",
+                  "tipo": "LACUNA",
+                  "enunciado": "Complete a pergunta de preço: How ___ is this coffee?",
+                  "dica": "Palavra que forma 'quanto custa' junto com How.",
+                  "explicacao": "Para perguntar o preço de algo, dizemos How much.",
+                  "respostasAceitas": ["much"],
+                  "alternativas": []
+                },
+                {
+                  "id": "exe-36",
+                  "tipo": "MULTIPLA_ESCOLHA",
+                  "enunciado": "O que quer dizer 'Go straight ahead'?",
+                  "explicacao": "Go straight ahead significa seguir reto, em frente.",
+                  "respostasAceitas": [],
+                  "alternativas": [
+                    { "id": "alt-36-a", "texto": "Siga em frente", "correta": true },
+                    { "id": "alt-36-b", "texto": "Vire à esquerda", "correta": false },
+                    { "id": "alt-36-c", "texto": "Volte duas quadras", "correta": false }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
